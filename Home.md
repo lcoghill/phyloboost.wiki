@@ -1,5 +1,3 @@
 Description
 
 Purpose
-
-Software Requirements
