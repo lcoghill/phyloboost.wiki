@@ -51,3 +51,25 @@ These steps will show you how to get the needed software dependencies installed 
 <pre>Install from the [MacApp Store](http://itunes.apple.com/us/app/xcode/id497799835)</pre>
 * MacPorts
 <pre>Install the correct [Package](https://www.macports.org/install.php) for your system.</pre>
+* Python 2.7
+<pre>$ sudo apt-get install python python-setuptools python-dev</pre>
+* Git
+<pre>$ sudo apt-get install git</pre>
+* Numpy
+<pre>$ sudo apt-get install numpy</pre>
+* Sci-py
+<pre>$ sudo apt-get install scipy</pre>
+* Biopython
+<pre>$ sudo apt-get install python-biopython python-biopython-doc</pre>
+* MUSCLE
+<pre>$ sudo apt-get install muscle</pre>
+* RAxML
+<pre>$ sudo apt-get install raxml</pre>
+* Blast+
+<pre>$ sudo apt-get install ncbi-blast+</pre>
+* IVY
+<pre>
+$ git clone https://github.com/rhr/ivy
+$ cd ivy
+$ sudo python setup.py install
+</pre>
