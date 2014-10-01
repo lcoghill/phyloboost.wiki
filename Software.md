@@ -8,12 +8,16 @@
 * [IVY](http://www.reelab.net/home/software/ivy/)
 * [Muscle](http://www.drive5.com/muscle/)
 * [RAxML](http://sco.h-its.org/exelixis/web/software/raxml/index.html)
-<a name="linux"></a>
 * [BLAST+](http://blast.ncbi.nlm.nih.gov/Blast.cgi?PAGE_TYPE=BlastDocs&DOC_TYPE=Download)
+* [Git]()
 
-<hr>
-
+***
+<a name="linux"></a>
 #### Linux Install Guide
+
+These steps will show you how to get the needed requirements installed for a Debian / Ubuntu based Linux distribution.
+* Python 2.7
+** <pre>$ sudo apt-get install python python-setuptools python-dev</pre>
 
 ***
 
