@@ -22,6 +22,14 @@ These steps will show you how to get the needed requirements installed for a Deb
 <pre>$ sudo apt-get install numpy</pre>
 * Sci-py
 <pre>$ sudo apt-get install scipy</pre>
+* Biopython
+<pre>$ sudo apt-get install python-biopython python-biopython-doc</pre>
+* MUSCLE
+<pre>$ sudo apt-get install muscle</pre>
+* RAxML
+<pre>$ sudo apt-get install raxml</pre>
+
+
 
 ***
 
