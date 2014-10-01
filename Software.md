@@ -57,13 +57,13 @@ $ sudo port selfupdate</pre>
 * Git
 <pre>Download and install the latest [Git package](http://git-scm.com/download/mac)</pre>
 * Numpy
-<pre>$ sudo py27-numpy</pre>
+<pre>$ sudo port py27-numpy</pre>
 * Sci-py
-<pre>$ sudo py27-scipy py27-ipython</pre>
+<pre>$ sudo port py27-scipy</pre>
 * Matplotlib
-<pre>$ sudo py27-matplotlib</pre> 
+<pre>$ sudo port py27-matplotlib</pre> 
 * Biopython
-<pre>$ sudo apt-get install python-biopython python-biopython-doc</pre>
+<pre>$ sudo port py27-biopython</pre>
 * MUSCLE
 <pre>$ sudo apt-get install muscle</pre>
 * RAxML
