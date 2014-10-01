@@ -77,7 +77,10 @@ Add MUSCLE to your path so the python wrappers can find it.
 * RAxML
 <pre>$ sudo port install raxml</pre>
 * Blast+
-<pre>$ sudo apt-get install ncbi-blast+</pre>
+<pre>Download Blast+ from NCBI.
+$ tar -xvf blast-2.2.22-universal-macosx.tar.gz
+$ 
+</pre>
 * IVY
 <pre>
 $ git clone https://github.com/rhr/ivy
