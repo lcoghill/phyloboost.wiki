@@ -17,7 +17,7 @@
 
 <b>Detailed Example</b>
 * [Reconstruct Clusters]()
-* [Augment / Extend Clusters via BLAST]()
+* [Augment / Extend Clusters]()
 * [Clean / Filter Clusters]()
 * [Build Alignments]()
 * [Build Trees]()
