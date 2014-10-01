@@ -34,9 +34,9 @@ These steps will show you how to get the needed requirements installed for a Deb
 <pre>$ sudo apt-get install ncbi-blast+</pre>
 * IVY
 <pre>
-$
-$
-$
+$ git clone https://github.com/rhr/ivy
+$ cd ivy
+$ sudo python setup.py install
 </pre>
 
 
