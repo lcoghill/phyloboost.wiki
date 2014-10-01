@@ -19,7 +19,7 @@ These steps will show you how to get the needed requirements installed for a Deb
 * Python 2.7
 <pre>$ sudo apt-get install python python-setuptools python-dev</pre>
 * Git
-<pre>$ sudo apt-get install git<pre>
+<pre>$ sudo apt-get install git</pre>
 * Numpy
 <pre>$ sudo apt-get install numpy</pre>
 * Sci-py
