@@ -50,9 +50,8 @@ These steps will show you how to get the needed software dependencies installed 
 * XCode
 <pre>Install from the [MacApp Store](http://itunes.apple.com/us/app/xcode/id497799835)</pre>
 * MacPorts
-<pre>Install the correct [Package](https://www.macports.org/install.php) for your system.
-sudo port selfupdate
-</pre>
+Install the correct [Package](https://www.macports.org/install.php) for your system.
+<pre>$ sudo port selfupdate</pre>
 * Python 2.7
 <pre>$ sudo port install py27-matplotlib py27-numpy py27-scipy py27-ipython</pre>
 * Git
