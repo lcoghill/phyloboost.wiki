@@ -1,4 +1,8 @@
 [Home](https://github.com/lcoghill/phyloboost/wiki)
+* [Description]()
+* [Purpose]()
+* [Quick Start]()
+* [Data Architecture]()
 
 [Software Dependencies](https://github.com/lcoghill/phyloboost/wiki/software)
 * [General List]()
