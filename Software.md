@@ -11,7 +11,7 @@
 <a name="linux"></a>
 * [BLAST+](http://blast.ncbi.nlm.nih.gov/Blast.cgi?PAGE_TYPE=BlastDocs&DOC_TYPE=Download)
 
-***
+<hr>
 
 #### Linux Install Guide
 
