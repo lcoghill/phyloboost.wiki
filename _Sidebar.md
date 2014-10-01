@@ -1,7 +1,6 @@
 <b>Home</b>
 * [Description](https://github.com/lcoghill/phyloboost/wiki)
 * [Purpose](https://github.com/lcoghill/phyloboost/wiki/#purpose)
-* [Quick Start](https://github.com/lcoghill/phyloboost/wiki/#quick-start)
 * [Installation](https://github.com/lcoghill/phyloboost/wiki/#installation)
 * [Data Architecture](https://github.com/lcoghill/phyloboost/wiki/data-architecture/)
 
