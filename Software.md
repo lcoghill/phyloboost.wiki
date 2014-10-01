@@ -65,7 +65,11 @@ $ sudo port selfupdate</pre>
 * Biopython
 <pre>$ sudo port py27-biopython</pre>
 * MUSCLE
-<pre>$ sudo apt-get install muscle</pre>
+<pre>Download [MUSCLE](http://www.drive5.com/muscle/downloads.htm) to a location of your choosing.
+$ tar -xvf muscle3.8.31_i86darwin64.tar.gz
+$ sudo open -a TextEdit .profile
+Add MUSCLE to your path so the python wrappers can find it.
+</pre>
 * RAxML
 <pre>$ sudo apt-get install raxml</pre>
 * Blast+
