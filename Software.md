@@ -56,7 +56,8 @@ These steps will show you how to get the needed software dependencies installed 
 <pre>Install the correct [Package](https://www.macports.org/install.php) for your system.
 $ sudo port selfupdate</pre>
 * Python 2.7
-<pre>$ sudo port install python27</pre>
+<pre>$ sudo port install python27
+$ port select --set python python27</pre>
 * Git
 <pre>Download and install the latest [Git package](http://git-scm.com/download/mac)</pre>
 * Numpy
