@@ -71,7 +71,8 @@ $ port select --set python python27</pre>
 * MUSCLE
 <pre>Download [MUSCLE](http://www.drive5.com/muscle/downloads.htm) to a location of your choosing.
 $ tar -xvf muscle3.8.31_i86darwin64.tar.gz
-$ sudo open -a TextEdit .profile
+$ nano ~/.profile
+$ export PATH=/Users/YourName/muscle3.8.31_i86darwin64/bin:${PATH}
 Add MUSCLE to your path so the python wrappers can find it.
 </pre>
 * RAxML
@@ -79,7 +80,9 @@ Add MUSCLE to your path so the python wrappers can find it.
 * Blast+
 <pre>Download Blast+ from NCBI.
 $ tar -xvf blast-2.2.22-universal-macosx.tar.gz
-$ 
+$ mv blast-2.2.22 ~/
+$ nano ~/.profile
+$ export PATH=/Users/YourName/blast-2.2.22/bin:${PATH}
 </pre>
 * IVY
 <pre>
