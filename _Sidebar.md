@@ -2,6 +2,7 @@
 * [Description]()
 * [Purpose]()
 * [Quick Start]()
+* [Installation]()
 * [Data Architecture]()
 
 [Software Dependencies](https://github.com/lcoghill/phyloboost/wiki/software)
