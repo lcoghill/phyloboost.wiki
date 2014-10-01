@@ -17,7 +17,11 @@
 
 These steps will show you how to get the needed requirements installed for a Debian / Ubuntu based Linux distribution.
 * Python 2.7
-** <pre>$ sudo apt-get install python python-setuptools python-dev</pre>
+<pre>$ sudo apt-get install python python-setuptools python-dev</pre>
+* Numpy
+<pre>$ sudo apt-get install numpy</pre>
+*Sci-py
+<pre>$ sudo apt-get install scipy</pre>
 
 ***
 
