@@ -1,7 +1,7 @@
-Description
+## Description
 
-Purpose
+## Purpose
 
-Installation
+## Quick Start Guide
 
-Quick Start Guide
+## Installation
