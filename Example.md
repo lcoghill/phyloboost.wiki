@@ -13,5 +13,5 @@
 <a name="trees"></a>
 ####Build Trees
 
-<a name="convex-subtrees"></a>
+<a name="extract-convex"></a>
 ####Root / Extract Convex Subtrees
