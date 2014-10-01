@@ -75,7 +75,7 @@ $ sudo open -a TextEdit .profile
 Add MUSCLE to your path so the python wrappers can find it.
 </pre>
 * RAxML
-<pre>$ sudo apt-get install raxml</pre>
+<pre>$ sudo port install raxml</pre>
 * Blast+
 <pre>$ sudo apt-get install ncbi-blast+</pre>
 * IVY
