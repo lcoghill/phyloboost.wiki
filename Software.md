@@ -55,7 +55,7 @@ $ sudo port selfupdate</pre>
 * Python 2.7
 <pre>$ sudo port install py27-matplotlib py27-numpy py27-scipy py27-ipython</pre>
 * Git
-<pre>$ sudo apt-get install git</pre>
+<pre>Download and install the latest [Git package](http://git-scm.com/download/mac)</pre>
 * Numpy
 <pre>$ sudo apt-get install numpy</pre>
 * Sci-py
