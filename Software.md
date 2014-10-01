@@ -10,6 +10,7 @@
 * [RAxML](http://sco.h-its.org/exelixis/web/software/raxml/index.html)
 * [BLAST+](http://blast.ncbi.nlm.nih.gov/Blast.cgi?PAGE_TYPE=BlastDocs&DOC_TYPE=Download)
 * [Git]()
+* [Graph-tool](http://graph-tool.skewed.de/)
 
 ***
 <a name="linux"></a>
@@ -44,3 +45,4 @@ $ sudo python setup.py install
 
 <a name="mac"></a>
 #### Mac OS X Install Guide
+These steps will show you how to get the needed software dependencies installed for Mac OS X. It can be a little tricky on OS X, so I strongly recommend using 
