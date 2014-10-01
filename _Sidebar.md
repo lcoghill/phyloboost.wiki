@@ -7,13 +7,13 @@
 
 <b>Software Dependencies</b>
 * [General List](https://github.com/lcoghill/phyloboost/wiki/software)
-* [Linux Install Instructions](https://github.com/lcoghill/phyloboost/wiki/linux-reqs)
-* [Mac OS X Install Instructions](https://github.com/lcoghill/phyloboost/wiki/mac-reqs)
+* [Linux Install Instructions](https://github.com/lcoghill/phyloboost/wiki/software/#linux)
+* [Mac OS X Install Instructions](https://github.com/lcoghill/phyloboost/wiki/software/#mac)
 
 <b>Database Requirements</b>
-* [General List](https://github.com/lcoghill/phyloboost/wiki/database-reqs)
-* [Linux Install Instructions](https://github.com/lcoghill/phyloboost/wiki/linux-db-reqs)
-* [Mac OS X Install Instructions](https://github.com/lcoghill/phyloboost/wiki/mac-db-reqs)
+* [General List](https://github.com/lcoghill/phyloboost/wiki/database-requirements)
+* [Linux Instructions](https://github.com/lcoghill/phyloboost/wiki/database-requirements/#linux)
+* [Mac OS X Instructions](https://github.com/lcoghill/phyloboost/wiki/database-requirements/#mac)
 
 <b>Detailed Example</b>
 * [Reconstruct Clusters](https://github.com/lcoghill/phyloboost/wiki/example/#clusters)
@@ -24,6 +24,6 @@
 * [Root / Extract Convex Subtrees](https://github.com/lcoghill/phyloboost/wiki/example/#extract-convex)
 
 <b>Web Application</b>
-* [Description]()
-* [Installation]()
-* [Usage]()
+* [Description](https://github.com/lcoghill/phyloboost/wiki/web-application/#description)
+* [Installation](https://github.com/lcoghill/phyloboost/wiki/web-application/#installation)
+* [Usage](https://github.com/lcoghill/phyloboost/wiki/web-application/#usage)
