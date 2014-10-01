@@ -1,21 +1,21 @@
-<b>[Home](https://github.com/lcoghill/phyloboost/wiki)</b>
+<b>Home</b>
 * [Description]()
 * [Purpose]()
 * [Quick Start]()
 * [Installation]()
 * [Data Architecture]()
 
-**** [Software Dependencies](https://github.com/lcoghill/phyloboost/wiki/software)
+<b>Software Dependencies</b>
 * [General List]()
 * [Linux Install Instructions]()
 * [Mac OS X Install Instructions]()
 
-**** [Database Requirements](https://github.com/lcoghill/phyloboost/wiki/databases)
+<b>Database Requirements</b>
 * [General List]()
 * [Linux Install Instructions]()
 * [Mac OS X Install Instructions]()
 
-**** [Detailed Example](https://github.com/lcoghill/phyloboost/wiki/example)
+<b>Detailed Example</b>
 * [Reconstruct Clusters]()
 * [Augment / Extend Clusters via BLAST]()
 * [Clean / Filter Clusters]()
