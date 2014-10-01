@@ -4,6 +4,7 @@
 * [Python 2.7](http://www.python.org)
 * [Numpy](http://www.numpy.org)
 * [Sci-py](http://www.scipy.org)
+* [Matplotlib]()
 * [Biopython](http://www.biopython.org/wiki/Main_Page)
 * [IVY](http://www.reelab.net/home/software/ivy/)
 * [Muscle](http://www.drive5.com/muscle/)
@@ -25,6 +26,8 @@ These steps will show you how to get the needed requirements installed for a Deb
 <pre>$ sudo apt-get install numpy</pre>
 * Sci-py
 <pre>$ sudo apt-get install scipy</pre>
+* Matplotlib
+<pre>$ sudo apt-get install python-matplotlib</pre>
 * Biopython
 <pre>$ sudo apt-get install python-biopython python-biopython-doc</pre>
 * MUSCLE
