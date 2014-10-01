@@ -3,7 +3,7 @@
 
 Phyloboost is a python pipeline that allows the reconstruction, augmentation and visualizaton of the similarity-based cluster sets constructed from the Phylota pipeline. These clusters contain datasets encompassing all of eukaryota from Genbank with more than 60,000 genera.
 
-<a name="purpose></a>
+<a name="purpose"></a>
 #### Purpose
 
 * Reconstruct the original cluster sets in FASTA format for easy use.
