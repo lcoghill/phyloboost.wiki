@@ -6,8 +6,8 @@
 3. [Sci-py](http://www.scipy.org)
 4. [Biopython](http://www.biopython.org/wiki/Main_Page)
 5. [IVY](http://www.reelab.net/home/software/ivy/)
-6. [Muscle](http://www.drive5.com/muscle/) for Alignments
-7. [RAxML](http://sco.h-its.org/exelixis/web/software/raxml/index.html) for Tree Building
+6. [Muscle](http://www.drive5.com/muscle/)
+7. [RAxML](http://sco.h-its.org/exelixis/web/software/raxml/index.html)
 <a name="linux"></a>
 8. [BLAST+](http://blast.ncbi.nlm.nih.gov/Blast.cgi?PAGE_TYPE=BlastDocs&DOC_TYPE=Download)
 
