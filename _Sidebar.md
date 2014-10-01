@@ -1,4 +1,4 @@
-**** [Home](https://github.com/lcoghill/phyloboost/wiki)
+<b>[Home](https://github.com/lcoghill/phyloboost/wiki)</b>
 * [Description]()
 * [Purpose]()
 * [Quick Start]()
