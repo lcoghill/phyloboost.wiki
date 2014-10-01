@@ -53,13 +53,15 @@ These steps will show you how to get the needed software dependencies installed 
 <pre>Install the correct [Package](https://www.macports.org/install.php) for your system.
 $ sudo port selfupdate</pre>
 * Python 2.7
-<pre>$ sudo port install py27-matplotlib py27-numpy py27-scipy py27-ipython</pre>
+<pre>$ sudo port install </pre>
 * Git
 <pre>Download and install the latest [Git package](http://git-scm.com/download/mac)</pre>
 * Numpy
-<pre>$ sudo apt-get install numpy</pre>
+<pre>$ sudo py27-numpy</pre>
 * Sci-py
-<pre>$ sudo apt-get install scipy</pre>
+<pre>$ sudo py27-scipy py27-ipython</pre>
+* Matplotlib
+<pre>$ sudo py27-matplotlib</pre> 
 * Biopython
 <pre>$ sudo apt-get install python-biopython python-biopython-doc</pre>
 * MUSCLE
