@@ -1,3 +1,3 @@
-#### [General Requirements](#general)
-#### [Linux Install Guide](#)
-#### [Mac OS X Install Guide](#)
+#### [General Requirements](#software)
+#### [Linux Install Guide](#linux)
+#### [Mac OS X Install Guide](#mac)
