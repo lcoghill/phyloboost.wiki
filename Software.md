@@ -50,4 +50,4 @@ These steps will show you how to get the needed software dependencies installed 
 * XCode
 <pre>Install from the [MacApp Store](http://itunes.apple.com/us/app/xcode/id497799835)</pre>
 * MacPorts
-<pre></pre>
+<pre>Install the correct [Package](https://www.macports.org/install.php) for your system.</pre>
