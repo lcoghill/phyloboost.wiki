@@ -45,4 +45,4 @@ $ sudo python setup.py install
 
 <a name="mac"></a>
 #### Mac OS X Install Guide
-These steps will show you how to get the needed software dependencies installed for Mac OS X. It can be a little tricky on OS X, so I strongly recommend using 
+These steps will show you how to get the needed software dependencies installed for Mac OS X. It can be a little tricky on OS X. MacOS X does not include integrated package management with automated dependency tracking, which means that the dependencies would have to be installed individually by hand. Instead we strongly recommend using a third-party package management system like [MacPorts](http://www.macports.org/).
