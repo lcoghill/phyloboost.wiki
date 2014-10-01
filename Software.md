@@ -18,6 +18,8 @@
 These steps will show you how to get the needed requirements installed for a Debian / Ubuntu based Linux distribution.
 * Python 2.7
 <pre>$ sudo apt-get install python python-setuptools python-dev</pre>
+* Git
+<pre>$ sudo apt-get install git<pre>
 * Numpy
 <pre>$ sudo apt-get install numpy</pre>
 * Sci-py
@@ -28,7 +30,14 @@ These steps will show you how to get the needed requirements installed for a Deb
 <pre>$ sudo apt-get install muscle</pre>
 * RAxML
 <pre>$ sudo apt-get install raxml</pre>
-
+* Blast+
+<pre>$ sudo apt-get install ncbi-blast+</pre>
+* IVY
+<pre>
+$
+$
+$
+</pre>
 
 
 ***
