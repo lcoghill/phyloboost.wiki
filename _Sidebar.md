@@ -24,5 +24,6 @@
 
 <b>Web Application</b>
 * [Description](https://github.com/lcoghill/phyloboost/wiki/web-application/#description)
+* [Requirements](https://github.com/lcoghill/phyloboost/wiki/web-application/#requirements)
 * [Installation](https://github.com/lcoghill/phyloboost/wiki/web-application/#installation)
 * [Usage](https://github.com/lcoghill/phyloboost/wiki/web-application/#usage)
