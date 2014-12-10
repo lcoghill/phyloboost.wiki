@@ -4,10 +4,15 @@ The first step is the reconstruct the sequence clusters from the downloaded phyl
 
 <code>
 input_file = "Name and Location of Phylota Tree File"
+
 out_dir = "Location where the cluster files will be stored"
+
 db_host = "host of mysql database. almost always 'localhost'"
+
 db_user = "username for database"
+
 db_password = "password for database"
+
 db_database = "name of the database we are accessing. probably 'phylota'"
 </code>
 
