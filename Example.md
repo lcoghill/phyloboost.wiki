@@ -28,6 +28,19 @@ Assuming everything is setup, you should start seeing output like:
 ####Augment / Extend Clusters
 This script performs a all-against-all blast search of a given cluster of sequences against a local copy of the [nt blast database](ftp://ftp.ncbi.nlm.nih.gov/blast/db/FASTA/) using Megablast. It will return a new fasta file including up to 5000 unique hits of a 98% or greater similarity that are within a given threshold of the median length of the original sequence set. [Megablast](http://www.ncbi.nlm.nih.gov/blast/html/megablast.html) is used because the sequences within the clusters are expected to be of very high similarity, and we are only seeking to add any new sequences of equally high similarity that were not originally included. Additionally, it's significantly faster than a traditional blastn search of this size. You can tweak certain parameters such as evalue and length filter as variables easily. If you are comfortable editing Python code, all of the blast parameters can be tweaked in the subprocess call directly. As a more general rule, this is a useful script to blast a large number of fasta files against a local blast database and rebuild those files including the new unique results. This script supports parallel processing and will ask you when you begin how many simultaneous processes you would like to run. Be careful not to select more cores than are free on your system or performance will be significantly reduced.  
 
+**Example:**
+```
+chmod +x build-phyloboost-blastdb.sh
+./build-phyloboost-blastdb.sh
+nano blast-search.py
+blast_db = "YOUR BLAST DB NAME HERE"
+cluster_dir = "PHYLOTA CLUSTER DIR HERE"
+blast_files = "DIRECTORY TO SAVE OUTPUT"
+e_value = 10 # You can change this if you want, but probably not needed
+length_filter = .50 # all sequences must be within this multiplier of the median seq len of the cluster
+python blast-search.py
+```
+
 <a name="clean"></a>
 ####Clean / Filter Clusters
 
