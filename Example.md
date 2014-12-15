@@ -26,8 +26,9 @@ Assuming everything is setup, you should start seeing output like:
  
 <a name="augment"></a>
 ####Augment / Extend Clusters
-
+This script performs a all-against-all blast search of a given cluster of sequences against a local copy of the [nt blast database](ftp://ftp.ncbi.nlm.nih.gov/blast/db/FASTA/) using Megablast. It will return a new fasta file including up to 5000 unique hits of a 98% or greater similarity that are within a given threshold of the median length of the original sequence set. [Megablast](http://www.ncbi.nlm.nih.gov/blast/html/megablast.html) is used because the sequences within the clusters are expected to be of very high similarity, and we are only seeking to add any new sequences of equally high similarity that were not originally included. Additionally, it's significantly faster than a traditional blastn search of this size. You can tweak certain parameters such as evalue and length filter as variables easily. If you are comfortable editing Python code, all of the blast parameters can be tweaked in the subprocess call directly. As a more general rule, this is a useful script to blast a large number of fasta files against a local blast database and rebuild those files including the new unique results. 
 <a name="clean"></a>
+
 ####Clean / Filter Clusters
 
 <a name="alignments"></a>
