@@ -17,11 +17,15 @@ db_database = "name of the database we are accessing. probably 'phylota'"
 ```
 After these are set, just run the script:
 
-```python build-clusters.py```
+```
+python build-clusters.py
+```
 
 Assuming everything is setup, you should start seeing output like: 
 
-```Sequences for tree 22136 successfully written to clusters/ti1028384_ci67.fasta.```
+```
+Sequences for tree 22136 successfully written to clusters/ti1028384_ci67.fasta.
+```
 
  
 <a name="augment"></a>
