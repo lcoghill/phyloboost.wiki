@@ -1,8 +1,8 @@
 <a name="general"></a>
 #### General List
 
-phylota db in mysql
-gi_taxid dump from NCBI in sqlite
+1. phylota db in mysql
+1. gi_taxid dump from NCBI in sqlite
 
 <a name="linux"></a>
 #### Linux Installation Guide
