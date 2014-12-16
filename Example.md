@@ -47,6 +47,9 @@ python blast-search.py
 
 <a name="clean"></a>
 ####Clean / Filter Clusters
+Rename the record id lines in all of the fasta files. 
+Check the fasta files for misidentified genomes and purge
+Check the fasta files for transposable elements and purge
 
 <a name="alignments"></a>
 ####Build Alignments
