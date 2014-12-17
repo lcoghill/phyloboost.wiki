@@ -37,18 +37,23 @@ This script performs a all-against-all blast search of a given cluster of sequen
 chmod +x build-phyloboost-blastdb.sh
 ./build-phyloboost-blastdb.sh
 nano blast-search.py
-blast_db = "YOUR BLAST DB NAME HERE"
-cluster_dir = "PHYLOTA CLUSTER DIR HERE"
-blast_files = "DIRECTORY TO SAVE OUTPUT"
-e_value = 10 # You can change this if you want, but probably not needed
-length_filter = .50 # all sequences must be within this multiplier of the median seq len of the cluster
+```
+You will need to set the following variables in the script before continuing:
+* blast_db = "**Blast DB Location**"
+* cluster_dir = "**Phylota Cluster Directory**"
+* blast_files = "**Directory to Save Output**"
+* e_value = **10**
+* length_filter = **.50**
+
+After these are set, execute the script:
+```
 python blast-search.py
 ```
 At this point you will have a set of fasta files that contain all the sequences from the original phylota tree clusters, along with new sequences added from the blast search. You can use these in whatever analysis you would like. However, if you want to continue with the pipleline, you'll need to run:
 ```
 python rename-fasta.py
 ```
-This script renames the record ids of all records in the fasta from a format of *gi|XXXX* to *giXXXX_tiXXXX*. Including the NCBI taxid for each record here is necessary for some of the later scripts to avoid having to repeatedly search a database or Entrez for that information. After this is done, you can continue with the rest of the pipeline. Be warned though, the data is still not filtered for any sequences that may cause problems in comparative analysis like transposable elements, sequences of high genetic similarity but low taxonomic similarity etc. If you would like to attempt to filter the sequences for problems, please see the **optional** step of Cleaning the FASTA below. 
+This script renames the record ids of all records in the fasta from a format of *gi|XXXX* to *giXXXX_tiXXXX*. Including the NCBI taxid for each record here is necessary for some of the later scripts to avoid having to repeatedly search a database or Entrez for that information. After this is done, you can continue with the rest of the pipeline. Be warned though, the data is still not filtered for any sequences that may cause problems in comparative analysis like transposable elements, sequences of high genetic similarity but low taxonomic similarity etc. If you would like to attempt to filter the sequences for problems, please see the **optional** step of [Filtering the clusters](https://github.com/lcoghill/phyloboost/wiki/example/#clean) below. 
 
 <a name="alignments"></a>
 ####Build Alignments
