@@ -8,6 +8,19 @@
 
 <a name="linux"></a>
 #### Linux Installation Guide
+###### Install Required Software
+```
+sudo apt-get install mysql-server
+sudo apt-get install ncbi-blast+
+sudo apt-get install sqlite3 libsqlite3-dev
+```
+######Setup and Prime the MySQL Database
+######Setup and Build NCBI NT Blast Database
+######Setup and Prime SQLite3 Database
 
 <a name="mac"></a>
 #### Mac OS X Installation Guide
+
+######Setup and Prime the MySQL Database
+######Setup and Build NCBI NT Blast Database
+######Setup and Prime SQLite3 Database
