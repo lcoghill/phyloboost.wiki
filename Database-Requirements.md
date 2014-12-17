@@ -15,6 +15,18 @@ sudo apt-get install ncbi-blast+
 sudo apt-get install sqlite3 libsqlite3-dev
 ```
 ######Setup and Prime the MySQL Database
+Download and rebuild all of the Phylota DB SQL parts:
+```
+wget http://phylota.net/pb/Download/184/*
+cat pb.bu.rel184.4.10.2012.part* > phylota_db.sql
+```
+Setup and prime MySQL:
+```
+mysql -uUSER -pPASS
+mysql> CREATE DATABASE phylota;
+mysql> use phylota;
+mysql> source phylota_db.sql
+```
 ######Setup and Build NCBI NT Blast Database
 ######Setup and Prime SQLite3 Database
 
