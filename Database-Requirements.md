@@ -51,7 +51,7 @@ sqlite> .separator "\t"
 sqlite> .import gi_taxid_nucl.dmp gi_to_ti
 sqlite> .quit
 ```
-If you prefer, there is a prebuilt copy available for download [here]() for the current phyloboost version.
+If you prefer, there is a prebuilt copy available for download [here](http://goo.gl/0fWq7T) for the current phyloboost version.
 
 <a name="mac"></a>
 #### Mac OS X Installation Guide
