@@ -21,7 +21,7 @@ This stage requires ~ 6GB of space when it's complete. Download and rebuild all 
 wget http://phylota.net/pb/Download/184/*
 cat pb.bu.rel184.4.10.2012.part* > phylota_db.sql
 ```
-Setup and prime MySQL:
+Prime MySQL:
 ```
 mysql -uUSER -pPASS
 mysql> CREATE DATABASE phylota;
@@ -34,9 +34,24 @@ In order to setup a local blast db you'll need to download the nt database in fa
 chmod +x build-phyloboost-blastdb.sh 
 ./build-phyloboost-blastdb.sh
 ```
-There is a prebuilt copy available for download [here]() for the current version.
-######Setup and Prime SQLite3 Database
+There is a prebuilt copy available for download [here]() for the current phyloboost version.
 
+######Setup and Prime SQLite3 Database
+The last primary step is the NCBI GI -> TAXID csv dump (~6GB) in sqlite3 format for fast and easy renaming of the sequences in the clusters. Later parts of the pipeline need to know the Taxid of the sequences, and it's faster and easier to just change the sequence id for each sequence early on using a direct source like this instead of making repetitive Entrez calls. 
+You'll need to download the xxxx file:
+```
+wget ftp://ftp.ncbi.nih.gov/pub/taxonomy/gi_taxid_nucl.zip
+```
+Then you'll need to create and prime the sqllite3 database with the csv file:
+```
+sqlite3 gi_taxid_nucl.db
+sqlite> create table gi_to_ti (gi integer primary key, ti integer index);
+sqlite> create index ti on gi_to_ti (ti);
+sqlite> .separator "\t"
+sqlite> .import gi_taxid_nucl.dmp gi_to_ti
+sqlite> .quit
+```
+If you prefer, there is a prebuilt copy available for download [here]() for the current phyloboost version.
 <a name="mac"></a>
 #### Mac OS X Installation Guide
 
