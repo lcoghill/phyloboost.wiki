@@ -43,7 +43,7 @@ After these are set, execute the script:
 ```
 python blast-search.py
 Getting a list of FASTA files...
-22XXX files successfully found.
+22165 files successfully found.
 
 There are 24 cores on this system.
 Number of cores to use(1): 8
