@@ -75,6 +75,8 @@ This script renames the record ids of all records in the fasta from a format of 
 
 <a name="clean"></a>
 ####Clean / Filter Clusters
-Rename the record id lines in all of the fasta files. 
-Check the fasta files for misidentified genomes and purge
-Check the fasta files for transposable elements and purge
+#####Check the fasta files for transposable elements and purge
+Transposable elements are dna sequences that can change their position within an organism's genome. This can lead to problems during comparative analysis. While identifying them is still an area of very active research, there are some basic steps we can take to try and minimize their influence on our data set for this process. The main goal is to just exclude any obvious TEs from the analysis. I've written a small set of tools that you can run against an entire directory of fasta files, identifying sequences with possible transpossable elements and remove them if you so desire. You can find the tools [here](https://github.com/lcoghill/transeeker/).
+#####Check for taxonomically misidentified sequences 
+(sequences that have very high genetically similarity, but have a taxid significantly distant from the rest of the cluster)
+#####Check the fasta files for misidentified genomes and purge
