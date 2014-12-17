@@ -1,5 +1,6 @@
 <a name="general"></a>
 #### General List
+In order to run the entire pipeline you'll need several different sources of additional data and specific methods of accessing that data. Everything you need to get setup is outlined below. When all said and done this part can require a significant amount of free disk space (~30 GB or more) so make sure you have that free before getting started. 
 
 1. phylota db in mysql
 1. copy of ncbi nt fasta dump in blast format
@@ -15,7 +16,7 @@ sudo apt-get install ncbi-blast+
 sudo apt-get install sqlite3 libsqlite3-dev
 ```
 ######Setup and Prime the MySQL Database
-Download and rebuild all of the Phylota DB SQL parts:
+This stage requires ~ 6GB of space when it's complete. Download and rebuild all of the Phylota DB SQL parts:
 ```
 wget http://phylota.net/pb/Download/184/*
 cat pb.bu.rel184.4.10.2012.part* > phylota_db.sql
@@ -28,7 +29,7 @@ mysql> use phylota;
 mysql> source phylota_db.sql
 ```
 ######Setup and Build NCBI NT Blast Database
-In order to setup a local blast db you'll need to download the nt database in fasta format. I have a simple shell script in the /tools directory that should download and build the blast database with the correct settings for you. After you download the script, change the permissions and run it with:
+In order to setup a local blast db you'll need to download the nt database in fasta format. I have a [simple shell script](https://github.com/lcoghill/phyloboost/blob/master/tools/build-phyloboost-blastdb.sh) in the /tools directory that should download and build the blast database with the correct settings for you. It's quite a large file, and when down will need about 20GB of free space. After you download the script, change the permissions and run it with:
 ```
 chmod +x build-phyloboost-blastdb.sh 
 ./build-phyloboost-blastdb.sh
