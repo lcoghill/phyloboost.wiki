@@ -28,6 +28,12 @@ mysql> use phylota;
 mysql> source phylota_db.sql
 ```
 ######Setup and Build NCBI NT Blast Database
+In order to setup a local blast db you'll need to download the nt database in fasta format. I have a simple shell script in the /tools directory that should download and build the blast database with the correct settings for you. After you download the script, change the permissions and run it with:
+```
+chmod +x build-phyloboost-blastdb.sh 
+./build-phyloboost-blastdb.sh
+```
+There is a prebuilt copy available for download [here]() for the current version.
 ######Setup and Prime SQLite3 Database
 
 <a name="mac"></a>
