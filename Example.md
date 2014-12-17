@@ -44,12 +44,11 @@ e_value = 10 # You can change this if you want, but probably not needed
 length_filter = .50 # all sequences must be within this multiplier of the median seq len of the cluster
 python blast-search.py
 ```
-
-<a name="clean"></a>
-####Clean / Filter Clusters
-Rename the record id lines in all of the fasta files. 
-Check the fasta files for misidentified genomes and purge
-Check the fasta files for transposable elements and purge
+At this point you will have a set of fasta files that contain all the sequences from the original phylota tree clusters, along with new sequences added from the blast search. You can use these in whatever analysis you would like. However, if you want to continue with the pipleline, you'll need to run:
+```
+python rename-fasta.py
+```
+This script renames the record ids of all records in the fasta from a format of *gi|XXXX* to *giXXXX_tiXXXX*. Including the NCBI taxid for each record here is necessary for some of the later scripts to avoid having to repeatedly search a database or Entrez for that information. After this is done, you can continue with the rest of the pipeline. Be warned though, the data is still not filtered for any sequences that may cause problems in comparative analysis like transposable elements, sequences of high genetic similarity but low taxonomic similarity etc. If you would like to attempt to filter the sequences for problems, please see the **optional** step of Cleaning the FASTA below. 
 
 <a name="alignments"></a>
 ####Build Alignments
@@ -59,3 +58,10 @@ Check the fasta files for transposable elements and purge
 
 <a name="extract-convex"></a>
 ####Root / Extract Convex Subtrees
+
+
+<a name="clean"></a>
+####Clean / Filter Clusters
+Rename the record id lines in all of the fasta files. 
+Check the fasta files for misidentified genomes and purge
+Check the fasta files for transposable elements and purge
