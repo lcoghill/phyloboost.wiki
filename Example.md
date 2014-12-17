@@ -1,6 +1,6 @@
 <a name="clusters"></a>
 ####Reconstruct Clusters
-The first step is the reconstruct the sequence clusters from the downloaded phylota tree set. This script assumes you have two data sources available. The first is a [MySQL](http://www.mysql.com/) database that contains the [phylota dataset](http://phylota.net/pb/Download/). The second is the [phylota tree set](http://phylota.net/pb/Download/pb.dmp.maximalnr.trees.184.gz). Please see [this page]() if you haven't set up these data sources yet. After those are present you just need to open up the script and set a few variables: 
+The first step is the reconstruct the sequence clusters from the downloaded phylota tree set. This script assumes you have two data sources available. The first is a [MySQL](http://www.mysql.com/) database that contains the [phylota dataset](http://phylota.net/pb/Download/). The second is the [phylota tree set](http://phylota.net/pb/Download/pb.dmp.maximalnr.trees.184.gz). Please see [this page](https://github.com/lcoghill/phyloboost/wiki/database-requirements) if you haven't set up these data sources yet. After those are present you just need to open up the script and set a few variables: 
 
 * input_file = "**Name and Location of Phylota Tree File**"
 * out_dir = "**Location where the cluster files will be stored**"
