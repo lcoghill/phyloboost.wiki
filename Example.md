@@ -75,8 +75,12 @@ This script renames the record ids of all records in the fasta from a format of 
 
 <a name="clean"></a>
 ####Clean / Filter Clusters
-#####Check the fasta files for transposable elements and purge
-Transposable elements are dna sequences that can change their position within an organism's genome. This can lead to problems during comparative analysis. While identifying them is still an area of very active research, there are some basic steps we can take to try and minimize their influence on our data set for this process. The main goal is to just exclude any obvious TEs from the analysis. I've written a small set of tools that you can run against an entire directory of fasta files, identifying sequences with possible transpossable elements and remove them if you so desire. You can find the tools [here](https://github.com/lcoghill/transeeker/).
+
+#####Check the fasta files for transposable elements
+Transposable elements are dna sequences that can change their position within an organism's genome. This can lead to problems during comparative analysis. While identifying them is still an area of very active research, there are some basic steps we can take to try and minimize their influence on our data set for this process. The main goal is to just exclude any obvious TEs from the analysis. I've written a small set of tools that you can run against an entire directory of fasta files, identifying sequences with possible transpossable elements and remove them if you so desire. You can find the tools [here](https://github.com/lcoghill/transeeker/) with instructions on how to use them.
+
 #####Check for taxonomically misidentified sequences 
-(sequences that have very high genetically similarity, but have a taxid significantly distant from the rest of the cluster)
-#####Check the fasta files for misidentified genomes and purge
+Sequences that have very high genetic similarity, but have a taxonomic identification significantly distant from the rest of the cluster can be problematic in later stages of this pipeline, or in almost any comparative analysis for that matter. We often make comparisons to genbank / some taxonomy for our genetic data assuming the identification in our source taxonomy is correct. There are cases where a sequence will cluster based on similarity with for example a cluster of fungi sequences, but be submitted to genbank as an insect. It's helpful to remove these mislabeled sequences as there is no way to know for sure which part of the data (sequence or taxon label) is incorrect. Below is a simple set of instructions to help do this.  
+
+#####Check the fasta files for cluster genome / locus similarity
+Ideally for a comparative study we would like all sequences in our clusters, which are identified by similarity to be from the same locus. Minimally, we would like them to be from the same part of the genome (chloroplast, mitochondria, etc.). Below are some instructions, along with some scripts to help identify the locus and genome for all sequences in our files where that information is availabe in Genbank. They will flag potential mismatches so that you can either conservatively purge them, or examine them individually and make a better decision.
