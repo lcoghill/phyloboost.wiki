@@ -1,20 +1,14 @@
 <a name="clusters"></a>
 ####Reconstruct Clusters
-The first step is the reconstruct the sequence clusters from the downloaded phylota tree set. This script assumes you have two data sources available. The first is a MySQL database that contains the phylota dataset. The second is the phylota tree set. After those are present you just need to open up the script and set a few variables: 
+The first step is the reconstruct the sequence clusters from the downloaded phylota tree set. This script assumes you have two data sources available. The first is a [MySQL](http://www.mysql.com/) database that contains the [phylota dataset](http://phylota.net/pb/Download/). The second is the [phylota tree set](http://phylota.net/pb/Download/pb.dmp.maximalnr.trees.184.gz). Please see [this page]() if you haven't set up these data sources yet. After those are present you just need to open up the script and set a few variables: 
 
-```
-input_file = "Name and Location of Phylota Tree File"
+* input_file = "**Name and Location of Phylota Tree File**"
+* out_dir = "**Location where the cluster files will be stored**"
+* db_host = "**host of mysql database. almost always 'localhost'**"
+* db_user = "**username for database**"
+* db_password = "**password for database**"
+* db_database = "**name of the database we are accessing. probably 'phylota'**"
 
-out_dir = "Location where the cluster files will be stored"
-
-db_host = "host of mysql database. almost always 'localhost'"
-
-db_user = "username for database"
-
-db_password = "password for database"
-
-db_database = "name of the database we are accessing. probably 'phylota'"
-```
 After these are set, just run the script:
 
 ```
@@ -48,7 +42,21 @@ You will need to set the following variables in the script before continuing:
 After these are set, execute the script:
 ```
 python blast-search.py
+Getting a list of FASTA files...
+22XXX files successfully found.
+
+There are 24 cores on this system.
+Number of cores to use(1): 8
+Using 8.0 cores.
 ```
+Assuming everything is setup correctly, you should start output to the terminal along the lines of: 
+```
+Blasting files ti27544_ci43.fas...
+Cleaning results for file ti27544_ci43.tsv
+Building expanded-fasta file ti27544_ci43.fas...
+```
+You will see this output for as many files as you have selected cores at once.
+
 At this point you will have a set of fasta files that contain all the sequences from the original phylota tree clusters, along with new sequences added from the blast search. You can use these in whatever analysis you would like. However, if you want to continue with the pipleline, you'll need to run:
 ```
 python rename-fasta.py
