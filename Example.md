@@ -55,7 +55,7 @@ Blasting files ti27544_ci43.fas...
 Cleaning results for file ti27544_ci43.tsv
 Building expanded-fasta file ti27544_ci43.fas...
 ```
-You will see this output for as many files as you have selected cores at once. This stage can take quite some time to run depending on the number of cores used and the amount of RAM in the system. Remember, you are blasting over 22,000 fasta files with an average of 10+ sequences against all of the nt dataset from Genbank. For example, running on a system with 12 cores, running at 1.6 Ghz per core with 48 GB of RAM this stage took about 7 days. 
+You will see this output for as many files as you have selected cores at once. This stage can take quite some time to run depending on the number of cores used and the amount of RAM in the system. Remember, you are blasting over 22,000 fasta files with an average of 10+ sequences against all of the nt dataset from Genbank. For example, running on a system with 12 cores, running at 1.6 Ghz per core with 48 GB of RAM this stage took about 20 days. 
 
 At this point you will have a set of fasta files that contain all the sequences from the original phylota tree clusters, along with new sequences added from the blast search. You can use these in whatever analysis you would like. However, if you want to continue with the pipleline, you'll need to run:
 ```
