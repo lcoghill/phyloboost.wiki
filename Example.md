@@ -73,7 +73,21 @@ python build-alignments.py
 ``` 
 if it is working correctly, you will get periodic output from both the script and muscle that looks something like:
 ```
-Output Here
+Aligning FASTA file ...ti216305_ci453.fas
+
+MUSCLE v3.8.31 by Robert C. Edgar
+
+http://www.drive5.com/muscle
+This software is donated to the public domain.
+Please cite: Edgar, R.C. Nucleic Acids Res 32(5), 1792-97.
+
+ti216305_ci453 1483 seqs, max length 1123, av length 536
+00:00:07 44 MB(2%) Iter 1 100.00% K-mer dist pass 1
+00:00:07 44 MB(2%) Iter 1 100.00% K-mer dist pass 2
+...
+...
+...
+Removing bases with less than X.X density.
 ```
 <a name="trees"></a>
 ####Build Trees
