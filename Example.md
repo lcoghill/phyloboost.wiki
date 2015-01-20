@@ -65,7 +65,16 @@ This script renames the record ids of all records in the fasta from a format of 
 
 <a name="alignments"></a>
 ####Build Alignments
+This script will read in all of the fasta files in a given directory, and then build DNA sequence alignments with those files using Muscle. You can (and should) tweak parameters such as the max iterations and the max number of trees per iteration in the script before running it. It will additionally create a second alignment file, where the alignments are filtered based on alignment column density. For example, if you set the filter density to 0.50, all columns in the entire alignment that have a "-" in more than 50% of the rows of the column will be removed. This is completely optional and can be turned off by setting the density value to 0. If you use this feature, the original alignments are retained in the specified alignment directory, and the reduced alignments are saved in the reduced alignment directory specified. 
 
+Once all the variables are set, the script can be executed with:
+```
+python build-alignments.py
+``` 
+if it is working correctly, you will get periodic output from both the script and muscle that looks something like:
+```
+Output Here
+```
 <a name="trees"></a>
 ####Build Trees
 
