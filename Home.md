@@ -6,8 +6,7 @@ Phyloboost is a python pipeline that allows the reconstruction, augmentation and
 <a name="purpose"></a>
 #### Purpose
 
-* Reconstruct the original cluster sets for the unrooted trees in FASTA format for easy use.
-* Augment / Expand the clusters with additional sequences through BLAST searches.
+* Denovo clustering of eukaryotic Genbank DNA sequences.
 * Filter the clusters removing any 'model organisms' identified by algorithms.
 * Filter the clusters removing taxonomically misidentified sequences.
 * Filter the clusters removing any 'known' tranposable elements.
