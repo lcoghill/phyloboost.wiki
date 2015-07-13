@@ -1,4 +1,5 @@
-- Download Genbank  
+- Download Genbank 
+- Check integrity of Genbank data 
 - Build Clusters  
 - Filter Clusters  
 - Build Alignments  
