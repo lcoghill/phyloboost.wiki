@@ -52,6 +52,8 @@ At this point the data is in pretty good shape, and you'll probably notice that 
 Once all of this filtering is done, you will need to filter a second time for PI clusters. Some of the clusters will likely have had sequences removed, and that may drop them under the threshold of 4 or more unique taxa, to be considered phylogenetically informative. Just run the [pull-pic-clusters.py]() script on your newly filtered clusters and your data is ready.
 
 ### Build Alignments  
+The next step is to build alignments for each of our filtered clusters. This is a relatively standard method, we have just provided a script, [build-alignments.py](https://github.com/lcoghill/phyloboost/blob/master/pipeline/build-alignments.py), that will automate building the alignment for all of the clusters in a directory. Each alignment is built with [MUSCLE](http://www.drive5.com/muscle/), and the alignment parameters can be tweaked inside the script as necessary. The defaults were chosen on the premise of speed and accuracy balance. The output is a directory of alignments in FASTA format for each cluster. There will be a second directory of FASTA files, *reduced-alignments/*, that contains the same alignments, but filtered for column density. For each alignment, each column is examined, and if a given column contains missing data in more than X percentage threshold of it's rows, it is removed. Either dataset can be used from here on out. 
+
 ### Build Trees  
 ### Collapse poorly supported nodes  
 ### Extract rooted convex subtrees  
