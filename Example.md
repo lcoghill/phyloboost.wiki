@@ -57,10 +57,10 @@ The next step is to build alignments for each of our filtered clusters. This is 
 ### Build Trees  
 In order to understand the relationships between taxa in a given cluster we need to build gene trees for each cluster. We have tools that give you two options to do this.  
 
-1. [build-trees-raxml.py]() - Trees are built using [RAxML](http://sco.h-its.org/exelixis/web/software/raxml/index.html). Standard maximum likelihood method. Works well, but can take a very long time with bootstrap replicates.
-1. [build-trees-fasttree.py]() - Trees are built using [FastTree](http://www.microbesonline.org/fasttree/). Infers an approximately-maximum-likelihood tree with support values for each node. Much faster than RAxML but the trees are usually a little less accurate. 
+1. [build-trees-raxml.py](https://github.com/lcoghill/phyloboost/blob/master/pipeline/build-trees-raxml.py) - Trees are built using [RAxML](http://sco.h-its.org/exelixis/web/software/raxml/index.html). Standard maximum likelihood method. Works well, but can take a very long time with bootstrap replicates.
+1. [build-trees-fasttree.py](https://github.com/lcoghill/phyloboost/blob/master/pipeline/build-trees-fasttree.py) - Trees are built using [FastTree](http://www.microbesonline.org/fasttree/). Infers an approximately-maximum-likelihood tree with support values for each node. Much faster than RAxML but the trees are usually a little less accurate. 
 
-Both of these scripts accept a directory of alignment files in FASTA format, and will build a tree with the given parameters for each alignment. At the end, all of the best trees are combined into a single ***trees.out*** file in [newick]() format. For our normal run, we use the RAxML method with 100 bootstrap replicates. Be warned though, on a relatively fast system using up to 20 cores this can still take weeks to run.
+Both of these scripts accept a directory of alignment files in FASTA format, and will build a tree with the given parameters for each alignment. At the end, all of the best trees are combined into a single ***trees.out*** file in [newick](https://en.wikipedia.org/wiki/Newick_format) format. For our normal run, we use the RAxML method with 100 bootstrap replicates. Be warned though, on a relatively fast system using up to 20 cores this can still take weeks to run.
 ### Collapse poorly supported nodes  
 ### Extract rooted convex subtrees  
 ### Create Taxonomy-Phylogeny-Alignment Graph
