@@ -6,7 +6,7 @@
 - Format **Genbank (full)**
 - Click **Create File**
 
-At the time of building this wiki, it should be somewhere around 5,153,898 records. It'll take awhile to download based on your connection.
+At the time of building this wiki, it should be somewhere around 5.1 million records. It'll take awhile to download based on your connection.
 
 ### Parse and Format the Data
 
@@ -27,7 +27,7 @@ Once you have the FASTA file generated, there is one additional, optional step y
 
 ### Build Clusters  
 
-Once your data is properly formatted, you can build the clusters. Clusters are built using the program [VSEARCH](https://github.com/torognes/vsearch). If you installed the requirements listed previously in the wiki, you should be set. You can tweak the parameters as necessary, but we find that a 70% similarity threshold works pretty well. An example execution might be:  
+Once your data is properly formatted, you can build the clusters. Clusters are built using the program [VSEARCH](https://github.com/torognes/vsearch). If you installed the [requirements]() listed previously in the wiki, you should be set. You can tweak the parameters as necessary, but we find that a 70% similarity threshold works pretty well. An example execution might be:  
 
     $ vsearch --cluster_fast eukaryotic_genbank.fas --id 0.70 --out clust_
 
