@@ -38,7 +38,8 @@ This will produce the cluster files in the local directory, and each file with h
 There are a number of filters that are necessary in order to isolate the phylogenetically informative (PI) data from the raw clusters. Each step is covered below, and automated to some degree.  
 
 ##### Filter for only PI clusters
-In order for a cluster to be informative phylogenetically, it needs to contain at least 4 unique taxa so that a gene tree can be built from it later in the process. 
+In order for a cluster to be informative phylogenetically, it needs to contain at least 4 unique taxa so that a gene tree can be built from it later in the process to represent relationships. You can filter your clusters however you choose, but we do have a simple script, [pull-pic-clusters.py](), that will filter based on the number of taxa in each cluster. 
+    $ pull-pic-clusters.py
 ##### Filter transposable elements
 Transposable elements (transposons) jumping around the genome can obviously cause issues with phylogenetic signal. In order to minimize the effect of transposons, we filter out as many as we can. In order to do this we developed a simple tool called [Transeeker](https://github.com/lcoghill/transeeker). Transeeker accepts a directory of FASTA files (in this case our PI cluster files), and blasts them against a blast database of the latest version of [Repbase](http://www.girinst.org/repbase/). Any hits of a given threshold, and filtered out. While this step is optional, it's pretty fast and probably worth the time to have a slightly higher level of confidence in the data. You can find all the steps needed in the [Transeeker Repository](https://github.com/lcoghill/transeeker). 
 
