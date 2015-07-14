@@ -10,7 +10,7 @@ At the time of building this wiki, it should be somewhere around 5.1 million rec
 
 ### Parse and Format the Data
 
-Once you have the sequences downloaded, first we need to convert them to FASTA format. One reason not to download them as FASTA initially is so that you can control the various information that gets included in each record. The pipeline expects a FASTA file with a label formatted in a specific way.  
+Once you have the sequences downloaded, first we need to convert them to [FASTA](https://en.wikipedia.org/wiki/FASTA_format) format. One reason not to download them as FASTA initially is so that you can control the various information that gets included in each record. The pipeline expects a FASTA file with a label formatted in a specific way.  
 
     >giXXXX_tiXXXX_accXXXX Description  
     TCTAGAAATGAGTGATAATAAAACTGCTGATAAACAGTACGAGTCAGTATGATGGTGTTC  
