@@ -42,10 +42,10 @@ In order for a cluster to be informative phylogenetically, it needs to contain a
 
     $ pull-pic-clusters.py
 
-##### Filter transposable elements
+##### Filter transposable elements (optional)
 Transposable elements (transposons) jumping around the genome can obviously cause issues with phylogenetic signal. In order to minimize the effect of transposons, we filter out as many as we can. In order to do this we developed a simple tool called [Transeeker](https://github.com/lcoghill/transeeker). Transeeker accepts a directory of FASTA files (in this case our PI cluster files), and blasts them against a blast database of the latest version of [Repbase](http://www.girinst.org/repbase/). Any hits of a given threshold, and filtered out. While this step is optional, it's pretty fast and probably worth the time to have a slightly higher level of confidence in the data. You can find all the steps needed in the [Transeeker Repository](https://github.com/lcoghill/transeeker). 
 
-##### Filter mis-labeled sequences
+##### Filter mis-labeled sequences (optional, but highly recommended)
 At this point the data is in pretty good shape, and you'll probably notice that a fair bit of it has been filtered out. The final filtering stage is to attempt to clean up any mis-identified sequences. This means, sequences that cluster with one taxonomic group based on sequence similarity, but are taxonomically identified in Genbank as belonging to a very distantly related group. A very simple example of this might be, you have a sequence that clusters with a group of fungi based on similarity, but is labeled with the TI value of an insect. Since we have no way of knowing whether the TI is the error, or the sequence is incorrect, we need to exclude these sequences. Our simple method for doing this relies on the use of absolute deviations from the median. We have a tool, [find-outliers.py](https://github.com/lcoghill/phyloboost/blob/master/pipeline/find-outliers.py), that will calculate the median number of steps between any two taxa in a cluster along the taxonomy, and any sequence that is more than a given threshold of deviations away will be flagged in an output file. These can be reviewed, and then a second script, [purge-outliers](https://github.com/lcoghill/phyloboost/blob/master/pipeline/purge-outliers.py), can be used to remove them. If you don't care about the details, you can run them as follows: 
 
 ##### Filter for only PI clusters
@@ -61,7 +61,8 @@ In order to understand the relationships between taxa in a given cluster we need
 1. [build-trees-fasttree.py](https://github.com/lcoghill/phyloboost/blob/master/pipeline/build-trees-fasttree.py) - Trees are built using [FastTree](http://www.microbesonline.org/fasttree/). Infers an approximately-maximum-likelihood tree with support values for each node. Much faster than RAxML but the trees are usually a little less accurate. 
 
 Both of these scripts accept a directory of alignment files in FASTA format, and will build a tree with the given parameters for each alignment. At the end, all of the best trees are combined into a single ***trees.out*** file in [newick](https://en.wikipedia.org/wiki/Newick_format) format. For our normal run, we use the RAxML method with 100 bootstrap replicates. Be warned though, on a relatively fast system using up to 20 cores this can still take weeks to run.
-### Collapse poorly supported nodes  
+### Collapse poorly supported nodes (optional)
+In order to be sure that the relationships represented in our unrooted gene trees are accurate, we normally choose to collapse any nodes in each tree that are under 70% support. If you would like to perform this step on your trees, you can use the script [collapse-nodes.py](https://github.com/lcoghill/phyloboost/blob/master/pipeline/collapse-nodes.py). This script accepts the trees.out file, traverses each tree, and collapses any nodes with less than a given support value.
 ### Extract rooted convex subtrees  
 ### Create Taxonomy-Phylogeny-Alignment Graph
 - Merge all rooted trees into single data object  
