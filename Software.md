@@ -99,3 +99,6 @@ $ git clone https://github.com/rhr/ivy
 $ cd ivy
 $ sudo python setup.py install
 </pre>
+* VSEARCH
+<pre>
+Download [https://github.com/torognes/vsearch/blob/master/bin/vsearch-1.1.3-osx-x86_64](https://github.com/torognes/vsearch/blob/master/bin/vsearch-1.1.3-osx-x86_64)
