@@ -1,6 +1,6 @@
 <a name="general"></a>
 #### General List
-In order to run the entire pipeline you'll need several different sources of additional data and specific methods of accessing that data. Everything you need to get setup is outlined below. When all said and done this part can require a significant amount of free disk space (~30 GB or more) so make sure you have that free before getting started. 
+In order to run the entire pipeline you'll need a couple of different sources of additional data and specific methods of accessing that data. Everything you need to get setup is outlined below. When all said and done this part can require a significant amount of free disk space (~10 GB or more) so make sure you have that free before getting started. 
 
 
 1. gi_taxid dump from NCBI in sqlite format
