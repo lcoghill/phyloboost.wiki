@@ -30,7 +30,7 @@ Once you have the FASTA file generated, there is one additional, optional step y
 <a name="clusters"></a>
 ### Build Clusters  
 
-Once your data is properly formatted, you can build the clusters. Clusters are built using the program [VSEARCH](https://github.com/torognes/vsearch). If you installed the [requirements]() listed previously in the wiki, you should be set. You can tweak the parameters as necessary, but we find that a 70% similarity threshold works pretty well. An example execution might be:  
+Once your data is properly formatted, you can build the clusters. Clusters are built using the program [VSEARCH](https://github.com/torognes/vsearch). If you installed the [requirements](https://github.com/lcoghill/phyloboost/wiki/software) listed previously in the wiki, you should be set. You can tweak the parameters as necessary, but we find that a 70% similarity threshold works pretty well. An example execution might be:  
 
     $ vsearch --cluster_fast eukaryotic_genbank.fas --id 0.70 --out clust_
 
