@@ -15,13 +15,13 @@
 * [Mac OS X Instructions](https://github.com/lcoghill/phyloboost/wiki/database-requirements/#mac)
 
 <b>Walkthrough</b>
-* [Collect Raw Data](https://github.com/lcoghill/phyloboost/wiki/example/#data)
-* [Build Clusters](https://github.com/lcoghill/phyloboost/wiki/example/#clusters)
-* [Clean / Filter Clusters](https://github.com/lcoghill/phyloboost/wiki/example/#filter)
-* [Build Alignments](https://github.com/lcoghill/phyloboost/wiki/example/#alignments)
-* [Build Trees](https://github.com/lcoghill/phyloboost/wiki/example/#trees)
-* [Root / Extract Convex Subtrees](https://github.com/lcoghill/phyloboost/wiki/example/#convex_subtrees)
-* [Build Taxonomy-Phylogeny Alignment Graph](https://github.com/lcoghill/phyloboost/wiki/example/#merge)
+* [Collect Raw Data](https://github.com/lcoghill/phyloboost/wiki/walkthrough/#data)
+* [Build Clusters](https://github.com/lcoghill/phyloboost/wiki/walkthrough/#clusters)
+* [Clean / Filter Clusters](https://github.com/lcoghill/phyloboost/wiki/walkthrough/#filter)
+* [Build Alignments](https://github.com/lcoghill/phyloboost/wiki/walkthrough/#alignments)
+* [Build Trees](https://github.com/lcoghill/phyloboost/wiki/walkthrough/#trees)
+* [Root / Extract Convex Subtrees](https://github.com/lcoghill/phyloboost/wiki/walkthrough/#convex_subtrees)
+* [Build Taxonomy-Phylogeny Alignment Graph](https://github.com/lcoghill/phyloboost/wiki/walkthrough/#merge)
 
 <b>Web Application</b>
 * [Description](https://github.com/lcoghill/phyloboost/wiki/web-application/#description)
