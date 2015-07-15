@@ -43,6 +43,14 @@ $ git clone https://github.com/rhr/ivy
 $ cd ivy
 $ sudo python setup.py install
 </pre>
+* VSEARCH
+<pre>
+cd ~
+mkdir -p bin
+cd ./bin/
+wget https://github.com/torognes/vsearch/releases/download/v1.1.3/vsearch-1.1.3-linux-x86_64
+ln -s vsearch-1.1.3-linux-x86_64 vsearch
+<pre>
 
 
 ***
