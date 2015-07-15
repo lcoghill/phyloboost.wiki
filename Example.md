@@ -38,7 +38,7 @@ This will produce the cluster files in the local directory, and each file with h
 There are a number of filters that are necessary in order to isolate the phylogenetically informative (PI) data from the raw clusters. Each step is covered below, and automated to some degree.  
 
 ##### Filter for only PI clusters
-In order for a cluster to be informative phylogenetically, it needs to contain at least 4 unique taxa so that a gene tree can be built from it later in the process to represent relationships. You can filter your clusters however you choose, but we do have a simple script, [pull-pic-clusters.py](), that will filter based on the number of taxa in each cluster. 
+In order for a cluster to be informative phylogenetically, it needs to contain at least 4 unique taxa so that a gene tree can be built from it later in the process to represent relationships. You can filter your clusters however you choose, but we do have a simple script, [pull-pic-clusters.py](https://github.com/lcoghill/phyloboost/blob/master/pipeline/pull-pic-clusters.py), that will filter based on the number of taxa in each cluster. 
 
     $ pull-pic-clusters.py
 
