@@ -10,8 +10,8 @@
 * [Muscle](http://www.drive5.com/muscle/)
 * [RAxML](http://sco.h-its.org/exelixis/web/software/raxml/index.html)
 * [BLAST+](http://blast.ncbi.nlm.nih.gov/Blast.cgi?PAGE_TYPE=BlastDocs&DOC_TYPE=Download)
-* [vsearch]()
-* [Git]()
+* [vsearch](https://github.com/torognes/vsearch)
+* [Git](https://git-scm.com/)
 * [Graph-tool](http://graph-tool.skewed.de/)
 
 ***
