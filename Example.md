@@ -21,7 +21,7 @@ Once you have the sequences downloaded, first we need to convert them to [FASTA]
 1. **Description:** the genbank description for the record.  
 
 
-We have provided a script to help with this. It will parse the Genbank file with all the necessary information, and generate the properly formatted FASTA file. You can find the [script]() in the [tools ]() repository.
+We have provided a script to help with this. It will parse the Genbank file with all the necessary information, and generate the properly formatted FASTA file. You can find the script, [genbank-to-fasta.py](https://github.com/lcoghill/phyloboost/blob/master/tools/genbank-to-fasta.py) in the [tools ]() repository.
 
 Once you have the FASTA file generated, there is one additional, optional step you can perform. For our initial work, we wanted to avoid the inclusion of taxa that are redundantly researched (ie: model organisms). You can filter out our current list of [model organisms]() by running the [filter-models.py](https://github.com/lcoghill/phyloboost/blob/master/pipeline/filter-models.py) script if you want. This step is optional though, the rest of the pipeline will run without it.
 
